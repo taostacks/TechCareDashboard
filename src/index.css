@@ -1,0 +1,1546 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap");
+
+:root {
+  /* Colors: */
+  --unnamed-color-705aaa: #705aaa;
+  --unnamed-color-cbc8d4: #cbc8d4;
+  --activestate_bg_2: #d8fcf7;
+  --activestate_bg_1: #01f0d0;
+  --unnamed-color-0bd984: #0bd984;
+  --unnamed-color-072635: #072635;
+  --unnamed-color-0c3d5d: #0c3d5d;
+  --unnamed-color-084c77: #084c77;
+  --unnamed-color-055a92: #055a92;
+  --unnamed-color-006aac: #006aac;
+  --unnamed-color-007bc7: #007bc7;
+  --unnamed-color-707070: #707070;
+  --unnamed-color-f6f7f8: #f6f7f8;
+  --unnamed-color-f6f6f6: #f6f6f6;
+  --unnamed-color-ededed: #ededed;
+  --unnamed-color-000000: #000000;
+  --unnamed-color-878787: #878787;
+  --unnamed-color-ffffff: #ffffff;
+  --unnamed-color-ff6200: #ff6200;
+
+  /* Font/text values */
+  --unnamed-font-family-manrope: Manrope, sans-serif;
+  --unnamed-font-style-normal: normal;
+  --unnamed-font-weight-800: 800px;
+  --unnamed-font-weight-normal: normal;
+  --unnamed-font-weight-bold: bold;
+  --unnamed-font-size-14: 14px;
+  --unnamed-font-size-18: 18px;
+  --unnamed-font-size-24: 24px;
+  --unnamed-character-spacing-0: 0px;
+  --unnamed-line-spacing-19: 19px;
+  --unnamed-line-spacing-24: 24px;
+  --unnamed-line-spacing-33: 33px;
+  --unnamed-text-transform-titlecase: titlecase;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--unnamed-font-family-manrope);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+p {
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  width: 0.4rem;
+  height: 0.8rem;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px var(--unnamed-color-000000);
+  border-radius: 10px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #000000;
+  border-radius: 10px;
+}
+
+/* Character Styles */
+
+.active {
+  background: var(--activestate_bg_1);
+  border-radius: 41px;
+  padding: 0 0.4rem;
+  border: none;
+}
+
+.container__dashboard {
+  background-color: var(--unnamed-color-f6f7f8);
+  padding: 1rem;
+  width: 100%;
+  margin: 0;
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container__dashboard .icon {
+  width: 1rem;
+  margin-right: 0.2rem;
+}
+
+.container__dashboard .navbar {
+  background-color: var(--unnamed-color-ffffff);
+  border-radius: 70px;
+  padding: 0.5rem 1.5rem;
+  font-size: 0.875rem;
+  width: 100%;
+  display: flex;
+  flex-flow: row wrap;
+  justify-content: space-between;
+}
+.container__dashboard .navbar h5 {
+  font-size: 0.875rem;
+}
+
+.container__dashboard .navbar .navbar-brand {
+  width: 20%;
+  margin: 0;
+  overflow: hidden;
+}
+.container__dashboard .navbar .navbar-brand img {
+  width: 11rem;
+}
+
+.container__dashboard #navbars {
+  width: 40%;
+}
+.container__dashboard .navbar-nav .nav-item {
+  display: flex;
+  flex-flow: row;
+  margin: 0 0.6rem;
+  font-size: 0.875rem;
+  font-weight: bold;
+  align-items: center;
+}
+.container__dashboard .user_profile {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1rem;
+  width: 18%;
+}
+
+
+
+
+
+
+
+
+
+
+
+.bottom_section {
+  width: 100%;
+}
+
+.bottom_section {
+  display: flex;
+  flex-flow: row;
+  width: 100%;
+  justify-content: space-between;
+  /* margin: 0; */
+}
+
+.bottom_section aside {
+  background-color: var(--unnamed-color-ffffff);
+  border-radius: 1rem;
+  width: 24%;
+  height: 58.5rem;
+  margin: 1rem 0;
+  display: flex;
+  flex-flow: column;
+  gap: 0.8rem;
+  padding: 1rem 1.5rem;
+  font-size: 0.875rem;
+}
+
+.bottom_section aside h5 {
+  font-size: 0.875rem;
+  font-weight: bold;
+}
+
+.bottom_section aside .title_info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.bottom_section aside .title_info h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.bottom_section aside .patients_col {
+  overflow-y: scroll;
+  padding-right: 1rem;
+}
+.bottom_section aside .patients_col .patient_row {
+  display: flex;
+  justify-content: space-between;
+  margin: 1rem 0;
+}
+
+.bottom_section aside .patients_col .patient_row.select,
+.bottom_section aside .patients_col .patient_row:hover {
+  background-color: var(--activestate_bg_2);
+  cursor: pointer;
+}
+
+
+.bottom_section aside .patients_col .patient_row .patient_info {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+.bottom_section aside .patients_col .patient_row .patient_info .patient_dp img {
+  width: 4rem;
+  height: 4rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Main Section start  */
+.bottom_section main {
+  width: 75%;
+  display: flex;
+  flex-flow: row;
+  justify-content: end;
+  padding: 0;
+  gap: 1rem;
+}
+
+.bottom_section main .diagnostic__section {
+  display: flex;
+  flex-flow: column;
+  gap: 2.5rem;
+  width: 70%;
+  padding-left: 1rem;
+  margin: 1rem 0;
+  font-size: 0.875rem;
+}
+.bottom_section main .diagnostic__section .diagnostic_history {
+  background-color: var(--unnamed-color-ffffff);
+  border-radius: 12px;
+  display: flex;
+  flex-flow: column;
+  gap: 1rem;
+  padding: 1.5rem;
+  font-size: 0.875rem;
+}
+.bottom_section main .diagnostic__section .diagnostic__list h3,
+.bottom_section main .diagnostic__section .diagnostic_history h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_section {
+  width: 100%;
+  height: 298px;
+  background-color: #f4f0fe;
+  border-radius: 0.875rem;
+  display: flex;
+  flex-flow: row;
+  gap: 2rem;
+  padding: 1rem;
+  font-size: 0.875rem;
+}
+
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic_history
+  .chart_section
+  .chart_wrap {
+  width: 65%;
+}
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic_history
+  .chart_section
+  .chart {
+  height: 220px;
+}
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic_history
+  .chart_section
+  h4 {
+  font-size: 1.125rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic_history
+  .chart_section
+  .detail {
+  width: 30%;
+  display: flex;
+  flex-flow: column;
+  gap: 0.1rem;
+  font-size: 0.875rem;
+}
+
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic_history
+  .chart_section
+  .detail
+  .inline_it {
+  display: flex;
+  flex-flow: row;
+  align-items: center;
+  gap: 0.4rem;
+}
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic_history
+  .chart_section
+  .detail
+  .dia_color
+  > i {
+  color: #e66fd2;
+  font-size: 0.8rem;
+}
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic_history
+  .chart_section
+  .detail
+  .systo_color
+  > i {
+  color: #8c6fe6;
+  font-size: 0.8rem;
+}
+
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic_history
+  .chart_section
+  .detail
+  h3 {
+  font-size: 1.375rem;
+}
+.bottom_section main .diagnostic__section .diagnostic_history .health_data {
+  display: flex;
+  flex-flow: row;
+  gap: 0.2rem;
+  justify-content: space-between;
+}
+
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic_history
+  .health_data
+  .h_data {
+  width: 228px;
+  height: 242px;
+  border-radius: 12px;
+  padding: 0.8rem;
+  line-height: 2rem;
+}
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic_history
+  .health_data
+  .breath_data {
+  background: #e0f3fa;
+}
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic_history
+  .health_data
+  .temp_data {
+  background: #ffe6e9;
+}
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic_history
+  .health_data
+  .heart_data {
+  background: #ffe6f1;
+}
+
+.bottom_section main .diagnostic__section .diagnostic__list {
+  background-color: var(--unnamed-color-ffffff);
+  border-radius: 12px;
+  display: flex;
+  flex-flow: column;
+  gap: 1rem;
+  padding: 1rem;
+  font-size: 0.875rem;
+}
+
+.bottom_section main .diagnostic__section .diagnostic__list table {
+  width: 100%;
+}
+
+.bottom_section main .diagnostic__section .diagnostic__list table thead tr {
+  background-color: #f6f7f8;
+  padding: 1rem;
+  border-radius: 1.5rem;
+}
+
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic__list
+  table
+  thead
+  tr
+  th:first-child {
+  padding: 1rem;
+  border-radius: 1.5rem 0 0 1.5rem;
+}
+.bottom_section
+  main
+  .diagnostic__section
+  .diagnostic__list
+  table
+  thead
+  tr
+  th:last-child {
+  padding: 1rem;
+  border-radius: 0 1.5rem 1.5rem 0;
+}
+.bottom_section main .diagnostic__section .diagnostic__list table tbody {
+  overflow-y: scroll;
+}
+.bottom_section main .diagnostic__section .diagnostic__list table tr td {
+  padding: 1rem;
+}
+.bottom_section main .diagnostic__section .diagnostic__list .table__scroll {
+  width: 100%;
+  height: 10rem;
+  overflow-y: scroll;
+}
+
+
+
+
+
+
+/* Profile Section  */
+.bottom_section main .profile__section {
+  width: 30%;
+  padding: 0.5rem 0;
+}
+.bottom_section main .profile__section .patient_profile {
+  background-color: var(--unnamed-color-ffffff);
+  border-radius: 1rem;
+  display: flex;
+  flex-flow: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+.bottom_section main .profile__section .patient_profile .profile_dp img {
+  width: 11rem;
+}
+.bottom_section main .profile__section .patient_profile .profile_dp {
+  margin: 0 auto;
+  text-align: center;
+}
+.bottom_section main .profile__section .patient_profile .profile_dp h3 {
+  text-align: center;
+  margin-top: 1rem;
+}
+.bottom_section main .profile__section .patient_profile .bio .bio_data {
+  display: flex;
+  gap: 0.8rem;
+  margin: 1.2rem 0;
+}
+.bottom_section main .profile__section .patient_profile .btn-lg {
+  width: 95%;
+  height: 41px;
+  font-size: 85%;
+  background: var(--activestate_bg_1);
+  border-radius: 41px;
+  margin: 0 auto;
+  border: none;
+}
+
+.bottom_section main .profile__section .patient__result {
+  background-color: var(--unnamed-color-ffffff);
+  border-radius: 1rem;
+  display: flex;
+  flex-flow: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  height: 210px;
+}
+
+.bottom_section main .profile__section .patient_profile p {
+  font-size: 0.875rem;
+}
+
+
+.bottom_section main .profile__section .patient_profile p:last-child {
+  font-weight: bold;
+}
+
+.bottom_section main .profile__section .patient_profile h3,
+.bottom_section main .profile__section .patient__result h3 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.bottom_section main .profile__section .patient__result .result_col {
+  display: flex;
+  flex-flow: column;
+  gap: 1.5rem;
+  overflow-y: scroll;
+  height: 210px;
+}
+.bottom_section
+  main
+  .profile__section
+  .patient__result
+  .result_col
+  .result_row {
+  display: flex;
+  justify-content: space-between;
+}
+
+.bottom_section aside .patients_col .patient_row {
+  width: 100%;
+  padding: 0.5rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  font: inherit;
+}
+
+.bottom_section aside .patients_col .patient_row.select {
+  background-color: var(--activestate_bg_2);
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_canvas {
+  position: relative;
+  width: 100%;
+  height: 220px;
+}
+
+.dashboard_state {
+  padding: 0.75rem;
+  color: var(--unnamed-color-707070);
+}
+
+.dashboard_state.error {
+  width: 100%;
+  margin-top: 1rem;
+  color: #a4262c;
+  background: #fde7e9;
+  border-radius: 0.5rem;
+}
+
+@media (max-width: 1100px) {
+  .bottom_section {
+    flex-direction: column;
+  }
+
+  .bottom_section aside {
+    width: 100%;
+    height: auto;
+    max-height: 22rem;
+  }
+
+  .bottom_section aside .patients_col {
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+
+  .bottom_section aside .patients_col .patient_row {
+    min-width: 0;
+    flex: 0 0 auto;
+  }
+
+  .bottom_section main {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .bottom_section main .diagnostic__section,
+  .bottom_section main .profile__section {
+    width: 100%;
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 650px) {
+  .container__dashboard {
+    padding: 0.5rem;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic_history .chart_section {
+    height: auto;
+    flex-direction: column;
+  }
+
+  .bottom_section
+    main
+    .diagnostic__section
+    .diagnostic_history
+    .chart_section
+    .chart_wrap,
+  .bottom_section
+    main
+    .diagnostic__section
+    .diagnostic_history
+    .chart_section
+    .detail {
+    width: 100%;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic_history .health_data {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .bottom_section
+    main
+    .diagnostic__section
+    .diagnostic_history
+    .health_data
+    .h_data {
+    width: calc(50% - 0.25rem);
+  }
+}
+
+body {
+  min-width: 320px;
+  background: #f6f7f8;
+}
+
+.container__dashboard {
+  min-height: 100vh;
+  padding: 12px;
+  gap: 20px;
+  align-items: stretch;
+  overflow: visible;
+}
+
+.container__dashboard .navbar {
+  min-height: 56px;
+  flex-wrap: nowrap;
+  gap: 16px;
+  padding: 8px 18px;
+  box-shadow: 0 1px 5px rgb(7 38 53 / 8%);
+}
+
+.container__dashboard .navbar .navbar-brand {
+  flex: 0 0 auto;
+  width: auto;
+}
+
+.container__dashboard .navbar .navbar-brand img {
+  display: block;
+  width: 150px;
+}
+
+.container__dashboard #navbars {
+  flex: 1 1 auto;
+  width: auto;
+}
+
+.container__dashboard .navbar-nav {
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.container__dashboard .navbar-nav .nav-item {
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 24px;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.container__dashboard .navbar-nav .nav-item.active {
+  padding: 8px 12px;
+  background: var(--activestate_bg_1);
+}
+
+.container__dashboard .navbar-nav .nav-item .nav-link {
+  padding: 0;
+  color: var(--unnamed-color-072635);
+}
+
+.container__dashboard .navbar-nav .nav-item img {
+  width: 15px;
+  height: 15px;
+  margin-right: 5px;
+}
+
+.container__dashboard .navbar .user_profile {
+  flex: 0 0 auto;
+  width: auto;
+  gap: 8px;
+}
+
+.container__dashboard .navbar .user_profile > span img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.container__dashboard .navbar .user_profile .user_info h5 {
+  font-size: 11px;
+}
+
+.container__dashboard .navbar .user_profile .user_info p {
+  color: var(--unnamed-color-707070);
+  font-size: 10px;
+}
+
+.container__dashboard .navbar .user_profile .top_icons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: 4px;
+  padding-left: 10px;
+  border-left: 1px solid #e6e8e9;
+}
+
+.container__dashboard .navbar .user_profile .top_icons img {
+  width: 16px;
+  height: 16px;
+}
+
+.bottom_section {
+  display: grid;
+  grid-template-columns: minmax(210px, 23vw) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.bottom_section aside {
+  width: auto;
+  height: calc(100vh - 90px);
+  min-height: 500px;
+  max-height: 850px;
+  margin: 0;
+  padding: 16px 12px;
+  gap: 8px;
+}
+
+.bottom_section aside .title_info {
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.bottom_section aside .title_info h3,
+.bottom_section main .diagnostic__section .diagnostic__list h3,
+.bottom_section main .diagnostic__section .diagnostic_history > h3 {
+  color: var(--unnamed-color-072635);
+  font-size: 18px;
+}
+
+.bottom_section aside .title_info .search_icon {
+  width: 16px;
+  height: 16px;
+  color: var(--unnamed-color-072635);
+}
+
+.bottom_section aside .patients_col {
+  min-height: 0;
+  padding-right: 2px;
+}
+
+.bottom_section aside .patients_col .patient_row {
+  min-height: 50px;
+  margin: 0;
+  padding: 7px 6px;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.bottom_section aside .patients_col .patient_info {
+  min-width: 0;
+  gap: 8px;
+}
+
+.bottom_section aside .patients_col .patient_info .patient_dp img {
+  display: block;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.bottom_section aside .patients_col .patient_info h5 {
+  color: var(--unnamed-color-072635);
+  font-size: 11px;
+  line-height: 1.3;
+}
+
+.bottom_section aside .patients_col .patient_info p {
+  color: var(--unnamed-color-707070);
+  font-size: 10px;
+}
+
+.bottom_section aside .patients_col .patient_menu_icon {
+  flex: 0 0 auto;
+  width: 13px;
+  color: var(--unnamed-color-072635);
+}
+
+.bottom_section aside .patients_col .patient_row.select,
+.bottom_section aside .patients_col .patient_row:hover {
+  background-color: var(--activestate_bg_2);
+}
+
+.bottom_section main {
+  width: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.bottom_section main .diagnostic__section {
+  width: auto;
+  min-width: 0;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history,
+.bottom_section main .diagnostic__section .diagnostic__list,
+.bottom_section main .profile__section .patient_profile,
+.bottom_section main .profile__section .patient__result {
+  border-radius: 12px;
+  box-shadow: 0 1px 5px rgb(7 38 53 / 5%);
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history {
+  gap: 14px;
+  padding: 16px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history > h3 {
+  line-height: 1.3;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_section {
+  height: 218px;
+  gap: 14px;
+  padding: 12px;
+  background: #f4f0fe;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_section .chart_wrap {
+  display: flex;
+  min-width: 0;
+  width: 70%;
+  flex-direction: column;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 5px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_heading h4 {
+  margin: 0;
+  font-size: 13px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_heading select {
+  max-width: 120px;
+  padding: 4px 16px 4px 5px;
+  border: 0;
+  background: transparent;
+  color: var(--unnamed-color-707070);
+  font-size: 10px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_canvas {
+  min-height: 0;
+  height: 170px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_section .detail {
+  width: 30%;
+  min-width: 120px;
+  justify-content: center;
+  gap: 3px;
+  font-size: 10px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_section .detail h3 {
+  font-size: 15px;
+  line-height: 1.25;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_section .detail .inline_it {
+  gap: 5px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_section .detail .legend_dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 7px;
+  border-radius: 50%;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_section .detail .systo_color .legend_dot {
+  background: #e66fd2;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_section .detail .dia_color .legend_dot {
+  background: #8c6fe6;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_section .detail .inline_it p {
+  font-size: 10px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .chart_section .detail hr {
+  width: 100%;
+  margin: 4px 0;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .health_data {
+  gap: 12px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .health_data .h_data {
+  display: flex;
+  width: auto;
+  height: 152px;
+  flex: 1 1 0;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 2px;
+  padding: 10px;
+  line-height: 1.4;
+  border-radius: 10px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .health_data .vital_icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 4px;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .health_data .vital_icon img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .health_data .h_data p {
+  font-size: 10px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic_history .health_data .h_data h4 {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.bottom_section main .diagnostic__section .diagnostic__list {
+  gap: 12px;
+  padding: 16px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic__list .table__scroll {
+  height: 160px;
+  overflow: auto;
+}
+
+.bottom_section main .diagnostic__section .diagnostic__list table {
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 10px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic__list table thead tr {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.bottom_section main .diagnostic__section .diagnostic__list table thead tr th,
+.bottom_section main .diagnostic__section .diagnostic__list table tr td {
+  padding: 10px;
+  line-height: 1.4;
+}
+
+.bottom_section main .diagnostic__section .diagnostic__list table thead tr th:first-child {
+  border-radius: 24px 0 0 24px;
+}
+
+.bottom_section main .diagnostic__section .diagnostic__list table thead tr th:last-child {
+  border-radius: 0 24px 24px 0;
+}
+
+.bottom_section main .profile__section {
+  width: auto;
+  min-width: 0;
+  padding: 0;
+}
+
+.bottom_section main .profile__section .patient_profile {
+  gap: 14px;
+  margin-bottom: 20px;
+  padding: 18px 16px;
+}
+
+.bottom_section main .profile__section .patient_profile .profile_dp img {
+  display: block;
+  width: 138px;
+  height: 138px;
+  margin: 0 auto;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.bottom_section main .profile__section .patient_profile .profile_dp h3 {
+  margin-top: 10px;
+  color: var(--unnamed-color-072635);
+  font-size: 16px;
+}
+
+.bottom_section main .profile__section .patient_profile .bio .bio_data {
+  align-items: center;
+  gap: 9px;
+  margin: 9px 0;
+}
+
+.bottom_section main .profile__section .patient_profile .bio .bio_data > span:first-child {
+  display: grid;
+  width: 26px;
+  height: 26px;
+  flex: 0 0 26px;
+  place-items: center;
+  border-radius: 50%;
+  background: #f4f7f8;
+}
+
+.bottom_section main .profile__section .patient_profile .bio .bio_data img {
+  width: 14px;
+  height: 14px;
+}
+
+.bottom_section main .profile__section .patient_profile p {
+  font-size: 10px;
+  line-height: 1.45;
+}
+
+.bottom_section main .profile__section .patient_profile .show_information {
+  width: 90%;
+  min-height: 34px;
+  margin: 2px auto 0;
+  border: 0;
+  border-radius: 24px;
+  background: var(--activestate_bg_1);
+  color: var(--unnamed-color-072635);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.bottom_section main .profile__section .patient_profile .profile_extra {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 2px 0;
+  border-top: 1px solid #edf0f1;
+}
+
+.bottom_section main .profile__section .patient__result {
+  height: 190px;
+  gap: 10px;
+  padding: 14px;
+}
+
+.bottom_section main .profile__section .patient__result h3 {
+  font-size: 16px;
+}
+
+.bottom_section main .profile__section .patient__result .result_col {
+  height: auto;
+  gap: 0;
+}
+
+.bottom_section main .profile__section .patient__result .result_row {
+  min-height: 30px;
+  align-items: center;
+  padding: 6px 8px;
+  font-size: 10px;
+}
+
+.bottom_section main .profile__section .patient__result .result_row:nth-child(even) {
+  background: #f6f7f8;
+}
+
+.bottom_section main .profile__section .patient__result .result_row svg {
+  flex: 0 0 auto;
+  width: 12px;
+  color: #000;
+}
+
+@media (max-width: 1100px) {
+  .bottom_section {
+    display: grid;
+    grid-template-columns: minmax(200px, 23vw) minmax(0, 1fr);
+  }
+
+  .bottom_section aside {
+    width: auto;
+    height: calc(100vh - 90px);
+    max-height: 850px;
+  }
+
+  .bottom_section main {
+    width: auto;
+    display: grid;
+    grid-template-columns: minmax(0, 1.8fr) minmax(215px, 1fr);
+    flex-direction: initial;
+  }
+
+  .bottom_section main .diagnostic__section,
+  .bottom_section main .profile__section {
+    width: auto;
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .bottom_section {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bottom_section aside {
+    height: auto;
+    min-height: 0;
+    max-height: 250px;
+  }
+
+  .bottom_section aside .patients_col {
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-color: #072635 #edf0f1;
+    scrollbar-width: thin;
+  }
+
+  .bottom_section aside .patients_col::-webkit-scrollbar {
+    height: 4px;
+  }
+
+  .bottom_section aside .patients_col::-webkit-scrollbar-track {
+    border-radius: 999px;
+    background: #edf0f1;
+  }
+
+  .bottom_section aside .patients_col::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    background: #072635;
+  }
+
+  .bottom_section aside .patients_col .patient_row {
+    flex: 0 0 180px;
+  }
+}
+
+@media (max-width: 760px) {
+  .container__dashboard {
+    gap: 12px;
+    padding: 8px;
+  }
+
+  .container__dashboard .navbar {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 12px;
+  }
+
+  .container__dashboard .navbar .navbar-brand img {
+    width: 130px;
+  }
+
+  .container__dashboard .navbar .navbar-toggler {
+    margin-left: auto;
+    padding: 4px 8px;
+  }
+
+  .container__dashboard #navbars {
+    flex: 0 0 100%;
+  }
+
+  .container__dashboard .navbar-nav {
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .container__dashboard .navbar-nav .nav-item {
+    width: fit-content;
+  }
+
+  .container__dashboard .navbar .user_profile {
+    margin-left: 0;
+  }
+
+  .bottom_section main {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .bottom_section main .diagnostic__section {
+    gap: 14px;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic_history .chart_section {
+    height: auto;
+    flex-direction: column;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic_history .chart_section .chart_wrap,
+  .bottom_section main .diagnostic__section .diagnostic_history .chart_section .detail {
+    width: 100%;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic_history .chart_canvas {
+    height: 190px;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic_history .health_data .h_data {
+    height: auto;
+    min-height: 152px;
+  }
+
+  .bottom_section main .profile__section {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(180px, 1fr);
+    align-items: start;
+    gap: 14px;
+  }
+
+  .bottom_section main .profile__section .patient_profile {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .bottom_section main .diagnostic__section .diagnostic_history,
+  .bottom_section main .diagnostic__section .diagnostic__list {
+    padding: 12px;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic_history .chart_section {
+    height: auto;
+    flex-direction: column;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic_history .chart_section .chart_wrap,
+  .bottom_section main .diagnostic__section .diagnostic_history .chart_section .detail {
+    width: 100%;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic_history .chart_canvas {
+    height: 190px;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic_history .chart_section .detail {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic_history .chart_section .detail hr {
+    display: none;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic_history .health_data {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic_history .health_data .h_data {
+    min-width: calc(50% - 4px);
+  }
+
+  .bottom_section main .profile__section {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bottom_section main .profile__section .patient__result {
+    height: 190px;
+  }
+}
+
+.container__dashboard .dashboard_nav {
+  display: flex;
+  min-height: 60px;
+  flex-flow: row nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: clamp(8px, 1.4vw, 20px);
+  padding: 8px 18px;
+  border-radius: 32px;
+}
+
+.container__dashboard .dashboard_nav .navbar-brand {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.container__dashboard .dashboard_nav .navbar-toggler {
+  display: none;
+}
+
+.container__dashboard .dashboard_nav .navbar_menu {
+  display: flex;
+  min-width: 0;
+  flex: 1 1 auto;
+  justify-content: center;
+}
+
+.container__dashboard .dashboard_nav .navbar-nav {
+  display: flex;
+  flex-flow: row nowrap;
+  align-items: center;
+  gap: clamp(2px, 0.6vw, 9px);
+  margin: 0;
+}
+
+.container__dashboard .dashboard_nav .navbar-nav .nav-item {
+  flex: 0 0 auto;
+}
+
+.container__dashboard .dashboard_nav .user_profile {
+  flex: 0 0 auto;
+  margin: 0;
+}
+
+.container__dashboard .dashboard_nav .user_info {
+  min-width: max-content;
+}
+
+@media (max-width: 991px) {
+  .container__dashboard .dashboard_nav {
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    padding: 8px 14px;
+    border-radius: 22px;
+  }
+
+  .container__dashboard .dashboard_nav .navbar-brand {
+    order: 1;
+  }
+
+  .container__dashboard .dashboard_nav .navbar-toggler {
+    display: inline-flex;
+    width: 38px;
+    height: 36px;
+    align-items: center;
+    justify-content: center;
+    order: 0;
+    margin: 0;
+    padding: 6px;
+    border: 1px solid #dfe5e7;
+    border-radius: 10px;
+    box-shadow: none;
+  }
+
+  .container__dashboard .dashboard_nav .navbar-toggler:focus-visible {
+    outline: 2px solid #007bc7;
+    outline-offset: 2px;
+  }
+
+  .container__dashboard .dashboard_nav .navbar-toggler-icon {
+    width: 20px;
+    height: 20px;
+  }
+
+  .container__dashboard .dashboard_nav .user_profile {
+    order: 3;
+    margin-left: auto;
+  }
+
+  .container__dashboard .dashboard_nav .navbar_menu {
+    display: none;
+    width: 100%;
+    min-width: 100%;
+    flex: 0 0 100%;
+    order: 4;
+    padding: 8px;
+    border-radius: 14px;
+    background: #f6f8f9;
+  }
+
+  .container__dashboard .dashboard_nav .navbar_menu.is_open {
+    display: block;
+  }
+
+  .container__dashboard .dashboard_nav .navbar-nav {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .container__dashboard .dashboard_nav .navbar-nav .nav-item {
+    width: 100%;
+    min-height: 42px;
+    justify-content: flex-start;
+    padding: 10px 12px;
+    border-radius: 12px;
+  }
+
+  .container__dashboard .dashboard_nav .navbar-nav .nav-item.active {
+    padding: 10px 12px;
+  }
+
+  .container__dashboard .dashboard_nav .navbar-nav .nav-item .nav-link {
+    flex: 1;
+  }
+}
+
+@media (max-width: 420px) {
+  .container__dashboard .dashboard_nav {
+    gap: 6px;
+    padding: 8px 10px;
+  }
+
+  .container__dashboard .dashboard_nav .navbar-brand img {
+    width: 112px;
+  }
+
+  .container__dashboard .dashboard_nav .user_info {
+    display: none;
+  }
+
+  .container__dashboard .dashboard_nav .user_profile {
+    gap: 6px;
+  }
+
+  .container__dashboard .dashboard_nav .user_profile .top_icons {
+    gap: 6px;
+    margin-left: 1px;
+    padding-left: 7px;
+  }
+}
+
+@media (max-width: 350px) {
+  .container__dashboard .dashboard_nav .navbar-brand img {
+    width: 100px;
+  }
+
+  .container__dashboard .dashboard_nav .user_profile > span img {
+    width: 30px;
+    height: 30px;
+  }
+
+  .container__dashboard .dashboard_nav .user_profile .top_icons img {
+    width: 14px;
+    height: 14px;
+  }
+}
+
+@media (min-width: 901px) {
+  .bottom_section {
+    align-items: stretch;
+  }
+
+  .bottom_section aside {
+    height: 850px;
+    min-height: 0;
+    max-height: none;
+    align-self: stretch;
+  }
+
+  .bottom_section main {
+    align-self: stretch;
+    align-items: stretch;
+  }
+
+  .bottom_section main .diagnostic__section,
+  .bottom_section main .profile__section {
+    height: 100%;
+    min-height: 0;
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic__list {
+    flex: 1 1 auto;
+    /* min-height: 0; */
+  }
+
+  .bottom_section main .diagnostic__section .diagnostic__list .table__scroll {
+    height: auto;
+    min-height: 160px;
+    flex: 1 1 auto;
+  }
+
+  .bottom_section main .profile__section {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .bottom_section main .profile__section .patient_profile {
+    flex: 0 0 auto;
+  }
+
+  .bottom_section main .profile__section .patient__result {
+    height: 100px;
+    min-height: 0;
+    flex: 0 0 180px;
+    margin-top: auto;
+  }
+
+  .bottom_section main .profile__section .patient__result .result_col {
+    min-height: 0;
+    flex: 1 1 auto;
+    overflow-y: auto;
+  }
+}
