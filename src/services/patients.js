@@ -24,4 +24,5 @@ export async function fetchPatients(signal) {
   }
 
   return patients;
+  
 }
